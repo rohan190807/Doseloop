@@ -14,8 +14,8 @@ const int CLOSED_ANGLE = 0;     // lid closed
 const int ALARM_COUNT = 3;
 const int button[ALARM_COUNT]    = { 9, 10, 11 };
 const int led[ALARM_COUNT]       = { 5, 6, 7 };
-const int alarmHour[ALARM_COUNT] = { 17, 17, 17 };
-const int alarmMin[ALARM_COUNT]  = { 40, 41,42 };
+const int alarmHour[ALARM_COUNT] = {  }; // Add 3 Hour time
+const int alarmMin[ALARM_COUNT]  = {  }; // Add 3 minute time
 
 const unsigned long CLOSE_DELAY = 1000; 
 
